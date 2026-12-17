@@ -282,8 +282,9 @@ function renderHome() {
     const badge = $("resultBadge");
     badge.textContent = input.network === "testnet" ? "TESTNET" : "PUBLIC";
     badge.className = `badge ${input.network === "testnet" ? "badge-testnet" : "badge-public"}`;
-    $("resultCard").classList.add("fresh");
-    setTimeout(() => $("resultCard").classList.remove("fresh"), 700);
+    const card = $("resultCard");
+    card.classList.add("fresh");
+    setTimeout(() => card.classList.remove("fresh"), 700);
   }
 
   form.addEventListener("input", () => {
