@@ -1,0 +1,41 @@
+{
+  "name": "orbitpay",
+  "version": "0.1.0",
+  "description": "Serverless payment links for Stellar. Create an invoice, share a link, verify settlement on-chain.",
+  "type": "module",
+  "bin": {
+    "orbitpay": "bin/orbitpay.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "web/dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:testnet": "node scripts/testnet-e2e.js",
+    "build:web": "node scripts/build-web.js",
+    "demo": "node bin/orbitpay.js demo"
+  },
+  "keywords": [
+    "stellar",
+    "payments",
+    "payment-links",
+    "xlm",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@stellar/freighter-api": "^6.0.2",
+    "@stellar/stellar-sdk": "^17.5.0",
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

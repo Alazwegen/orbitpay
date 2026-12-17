@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-17T23:00:11.596Z",
+  "network": "testnet",
+  "link": "https://alazwegen.github.io/orbitpay/#/pay?v=1&to=GAYZJZRMEDKTGCEYMKVB6I3J7XXSREAYO6TB6AOJZCJ4K6J56JU7HF3X&amount=10&asset=XLM&memo=ORBIT-1IJQ1W&network=testnet&label=OrbitPay+testnet+demo",
+  "invoice": {
+    "v": 1,
+    "to": "GAYZJZRMEDKTGCEYMKVB6I3J7XXSREAYO6TB6AOJZCJ4K6J56JU7HF3X",
+    "amount": "10",
+    "asset": "XLM",
+    "memo": "ORBIT-1IJQ1W",
+    "network": "testnet",
+    "label": "OrbitPay testnet demo"
+  },
+  "payer": "GBAWHJX3W5IRFHZWP7ZESM6KEIOQWYO6QQHZKGBDLX4SSFDXVDFOB6HA",
+  "merchant": "GAYZJZRMEDKTGCEYMKVB6I3J7XXSREAYO6TB6AOJZCJ4K6J56JU7HF3X",
+  "txHash": "648490e583a2c7d0a54431458612941f375910a2f00a6d10569048b666baf845",
+  "ledger": 6304951,
+  "explorerUrl": "https://stellar.expert/explorer/testnet/tx/648490e583a2c7d0a54431458612941f375910a2f00a6d10569048b666baf845",
+  "verified": true
+}
