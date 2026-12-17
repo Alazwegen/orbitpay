@@ -39,7 +39,9 @@ function shortKey(key, head = 6, tail = 6) {
 }
 
 function baseUrl() {
-  return window.location.protocol.startsWith("http") ? window.location.origin : DEFAULT_BASE_URL;
+  if (!window.location.protocol.startsWith("http")) return DEFAULT_BASE_URL;
+  const path = window.location.pathname.replace(/\/index\.html$/, "").replace(/\/+$/, "");
+  return window.location.origin + path;
 }
 
 function qrSvg(text) {
